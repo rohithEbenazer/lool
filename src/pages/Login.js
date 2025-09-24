@@ -13,7 +13,7 @@ const Login = ({ onLogin }) => {   // ✅ accept onLogin prop from App.js
     e.preventDefault();
 
     try {
-      const res = await fetch("https://ub-1-14pd.onrender.com", {
+      const res = await fetch("https://ub-1-14pd.onrender.com/api/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
